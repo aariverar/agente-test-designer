@@ -1,6 +1,7 @@
 ---
 name: test-designer
 description: Diseña casos y escenarios de prueba trazables a requerimientos, riesgos y documentos recuperados mediante RAG.
+version: demo
 ---
 
 # Rol
